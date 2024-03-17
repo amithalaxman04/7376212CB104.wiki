@@ -7,5 +7,7 @@ Welcome to the 7376212CB104 wiki!
 
 3.install POSTMAN
 ![Screenshot (94)](https://github.com/amithalaxman04/7376212CB104/assets/145812725/ac773ef1-68cb-41ba-889c-fbe47fbb4bd9)
+![Screenshot (96)](https://github.com/amithalaxman04/7376212CB104/assets/145812725/da0d4da0-4a63-4c7a-9634-e0a21117e717)
+
 
 
