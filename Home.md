@@ -36,6 +36,10 @@ Welcome to the 7376212CB104 wiki!
 ![Screenshot (156)](https://github.com/amithalaxman04/7376212CB104/assets/145812725/eaac66bf-4e8b-4b31-aae6-dbb16a2e0426)
 ![Screenshot (155)](https://github.com/amithalaxman04/7376212CB104/assets/145812725/ef1dfb52-9268-48ab-9280-3033da9ce81f)
 ![Screenshot (157)](https://github.com/amithalaxman04/7376212CB104/assets/145812725/f38be00e-a595-4462-b13c-62d324343b39)
+13.pushed project to github
+![Screenshot (159)](https://github.com/amithalaxman04/7376212CB104/assets/145812725/44834532-c588-479a-bade-e6a6a1d10578)
+![Screenshot (158)](https://github.com/amithalaxman04/7376212CB104/assets/145812725/1a32e463-f7fc-47d8-a93e-0b5197c4b7c9)
+
 
 
 
