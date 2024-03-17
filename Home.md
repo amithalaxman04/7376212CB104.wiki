@@ -30,6 +30,9 @@ Welcome to the 7376212CB104 wiki!
 ![Screenshot (147)](https://github.com/amithalaxman04/7376212CB104/assets/145812725/b5228f5b-8c76-4201-8d87-c1f17197c4dc)
 ![Screenshot (149)](https://github.com/amithalaxman04/7376212CB104/assets/145812725/7a4123a8-fd29-4cec-a337-277b35c5eacf)
 ![Screenshot (150)](https://github.com/amithalaxman04/7376212CB104/assets/145812725/6aa4a9aa-e008-4cc0-b164-bc5b28a8b957)
+11.created a docker file named as "Dockerfile"
+![Screenshot (153)](https://github.com/amithalaxman04/7376212CB104/assets/145812725/767a24f1-2783-4d68-9930-c88b3a3b1a85)
+
 
 
 
