@@ -32,7 +32,10 @@ Welcome to the 7376212CB104 wiki!
 ![Screenshot (150)](https://github.com/amithalaxman04/7376212CB104/assets/145812725/6aa4a9aa-e008-4cc0-b164-bc5b28a8b957)
 11.created a docker file named as "Dockerfile"
 ![Screenshot (153)](https://github.com/amithalaxman04/7376212CB104/assets/145812725/767a24f1-2783-4d68-9930-c88b3a3b1a85)
-
+12.created docker image name as"7376212cb104" ,renamed to amitha04/golang and pushed docker images to docker files:
+![Screenshot (156)](https://github.com/amithalaxman04/7376212CB104/assets/145812725/eaac66bf-4e8b-4b31-aae6-dbb16a2e0426)
+![Screenshot (155)](https://github.com/amithalaxman04/7376212CB104/assets/145812725/ef1dfb52-9268-48ab-9280-3033da9ce81f)
+![Screenshot (157)](https://github.com/amithalaxman04/7376212CB104/assets/145812725/f38be00e-a595-4462-b13c-62d324343b39)
 
 
 
