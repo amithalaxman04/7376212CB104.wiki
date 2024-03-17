@@ -7,6 +7,7 @@ Welcome to the 7376212CB104 wiki!
 
 3.install POSTMAN
 ![Screenshot (96)](https://github.com/amithalaxman04/7376212CB104/assets/145812725/da0d4da0-4a63-4c7a-9634-e0a21117e717)
+4.create account in postman
 ![Screenshot (102)](https://github.com/amithalaxman04/7376212CB104/assets/145812725/66f47f61-c635-4c52-bd9e-0aed89c04db4)
 
 4.install go
