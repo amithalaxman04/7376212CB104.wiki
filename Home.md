@@ -24,7 +24,7 @@ Welcome to the 7376212CB104 wiki!
 8.created a main file named as "main.go"
 ![Screenshot (144)](https://github.com/amithalaxman04/7376212CB104/assets/145812725/5284a335-8325-4442-a227-7c4cf0651fe4)
 9.wrote code to print name,register_number,department,fav_colour,
-10.RUN in POSTMAN and also in browser:
+10.created and RUN REST API in POSTMAN and also in browser:
 ![Screenshot (145)](https://github.com/amithalaxman04/7376212CB104/assets/145812725/b1479caf-80f8-4d27-a596-7cb20afbdcaa)
 ![Screenshot (146)](https://github.com/amithalaxman04/7376212CB104/assets/145812725/73ee401e-57cf-447a-b6a5-c02984cdbdfe)
 ![Screenshot (147)](https://github.com/amithalaxman04/7376212CB104/assets/145812725/b5228f5b-8c76-4201-8d87-c1f17197c4dc)
