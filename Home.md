@@ -1,5 +1,11 @@
 Welcome to the 7376212CB104 wiki!
 1. create a new repository in github
+![Screenshot (92)](https://github.com/amithalaxman04/7376212CB104/assets/145812725/4e42b48c-ca68-4d0a-8b3a-9827f9588511)
+
 2.install vs code and install GO extension in it
+![Screenshot (90)](https://github.com/amithalaxman04/7376212CB104/assets/145812725/4a8a1426-b3c0-4d23-94d9-da0735020673)
+
 3.install POSTMAN
-![Screenshot (91)](https://github.com/amithalaxman04/7376212CB104/assets/145812725/4830970a-7a23-42e5-a387-e351ae14c33f)
+![Screenshot (94)](https://github.com/amithalaxman04/7376212CB104/assets/145812725/ac773ef1-68cb-41ba-889c-fbe47fbb4bd9)
+
+
