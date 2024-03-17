@@ -19,6 +19,20 @@ Welcome to the 7376212CB104 wiki!
 ![Screenshot (133)](https://github.com/amithalaxman04/7376212CB104/assets/145812725/d85919d2-c4e5-4e35-9276-32c82f96e853)
 6.first helloworld program in golang
 ![Screenshot (138)](https://github.com/amithalaxman04/7376212CB104/assets/145812725/a400cf48-2bd8-4065-841e-58f59a076429)
+7.created new repository with new name as "http-server" and installed modules
+![Screenshot (151)](https://github.com/amithalaxman04/7376212CB104/assets/145812725/454a1ca3-16a1-4c76-bbcb-4c61402ecba8)
+8.created a main file named as "main.go"
+![Screenshot (144)](https://github.com/amithalaxman04/7376212CB104/assets/145812725/5284a335-8325-4442-a227-7c4cf0651fe4)
+9.wrote code to print name,register_number,department,fav_colour,
+10.RUN in POSTMAN and also in browser:
+![Screenshot (145)](https://github.com/amithalaxman04/7376212CB104/assets/145812725/b1479caf-80f8-4d27-a596-7cb20afbdcaa)
+![Screenshot (146)](https://github.com/amithalaxman04/7376212CB104/assets/145812725/73ee401e-57cf-447a-b6a5-c02984cdbdfe)
+![Screenshot (147)](https://github.com/amithalaxman04/7376212CB104/assets/145812725/b5228f5b-8c76-4201-8d87-c1f17197c4dc)
+![Screenshot (149)](https://github.com/amithalaxman04/7376212CB104/assets/145812725/7a4123a8-fd29-4cec-a337-277b35c5eacf)
+![Screenshot (150)](https://github.com/amithalaxman04/7376212CB104/assets/145812725/6aa4a9aa-e008-4cc0-b164-bc5b28a8b957)
+
+
+
 
 
 
