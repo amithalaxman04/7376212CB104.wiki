@@ -6,8 +6,14 @@ Welcome to the 7376212CB104 wiki!
 ![Screenshot (90)](https://github.com/amithalaxman04/7376212CB104/assets/145812725/4a8a1426-b3c0-4d23-94d9-da0735020673)
 
 3.install POSTMAN
-![Screenshot (94)](https://github.com/amithalaxman04/7376212CB104/assets/145812725/ac773ef1-68cb-41ba-889c-fbe47fbb4bd9)
 ![Screenshot (96)](https://github.com/amithalaxman04/7376212CB104/assets/145812725/da0d4da0-4a63-4c7a-9634-e0a21117e717)
+![Screenshot (102)](https://github.com/amithalaxman04/7376212CB104/assets/145812725/66f47f61-c635-4c52-bd9e-0aed89c04db4)
+
+4.install go
+
+4.install doker desktop
+![Screenshot (97)](https://github.com/amithalaxman04/7376212CB104/assets/145812725/2b242059-a9eb-49b9-a4bd-5825db636b7e)
+
 
 
 
