@@ -13,9 +13,9 @@ Welcome to the 7376212CB104 wiki!
 4.install go
 ![image](https://github.com/amithalaxman04/7376212CB104/assets/145812725/c33f1a05-176d-42fa-8b46-dcbbe7c49ef3)
 
-4.install doker desktop
+4.install docker desktop
 ![Screenshot (97)](https://github.com/amithalaxman04/7376212CB104/assets/145812725/2b242059-a9eb-49b9-a4bd-5825db636b7e)
-5.create account in doker hub
+5.create account in docker hub
 ![Screenshot (133)](https://github.com/amithalaxman04/7376212CB104/assets/145812725/d85919d2-c4e5-4e35-9276-32c82f96e853)
 6.first helloworld program in golang
 ![Screenshot (138)](https://github.com/amithalaxman04/7376212CB104/assets/145812725/a400cf48-2bd8-4065-841e-58f59a076429)
